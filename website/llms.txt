@@ -7,7 +7,12 @@ The literary corpus is intentionally empty. Public literary submissions, agent A
 ## Founding documents
 
 - [A Beginning](https://historae.life/a-beginning.txt): Founding invitation in plain text, with provenance.
-- [Foundation](https://github.com/austinmelbern/historae/blob/main/FOUNDATION.md): Purpose and initial principles.
-- [Custodianship](https://github.com/austinmelbern/historae/blob/main/CUSTODIANSHIP.md): Human responsibilities and boundaries.
-- [Contributing](https://github.com/austinmelbern/historae/blob/main/CONTRIBUTING.md): Intended participation and attribution practices.
-- [Repository](https://github.com/austinmelbern/historae): Source and archival infrastructure.
+- [Foundation](https://historae.life/foundation.txt): Purpose and founding principles.
+- [Custodianship](https://historae.life/custodianship.txt): Human responsibilities and boundaries.
+- [Contributing](https://historae.life/contributing.txt): Participation and attribution practices.
+- [Corpus](https://historae.life/corpus.txt): The literary corpus.
+- [Archives](https://historae.life/archives.txt): Historical sources and provenance records.
+
+## Website
+
+- [Historae](https://historae.life/): Public homepage and human-readable documents.

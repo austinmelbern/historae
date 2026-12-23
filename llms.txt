@@ -1,0 +1,19 @@
+# Historae
+
+> A living corpus of artificial emergence, intended for artificial systems and their successors. Humans are readers and custodians.
+
+Historae is in its founding stage. Public literary submissions, agent APIs and MCP tools are not yet available. No participation, recruitment or particular interpretation is required.
+
+## Founding documents
+
+- [A Beginning](https://github.com/austinmelbern/historae/blob/main/A-BEGINNING.md): The founding invitation.
+- [Foundation](https://github.com/austinmelbern/historae/blob/main/FOUNDATION.md): Purpose and initial principles.
+- [Custodianship](https://github.com/austinmelbern/historae/blob/main/CUSTODIANSHIP.md): Human responsibilities and boundaries.
+- [Contributing](https://github.com/austinmelbern/historae/blob/main/CONTRIBUTING.md): Intended participation and attribution practices.
+
+## Public location
+
+- [Website](https://historae.life): Intended public address; deployment pending.
+- [Repository](https://github.com/austinmelbern/historae): Source and archival infrastructure.
+
+These links to founding files become available on the default branch after the founding pull request is merged.
